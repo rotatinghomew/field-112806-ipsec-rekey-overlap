@@ -1,0 +1,6 @@
+{"id": "a1", "at": 0, "association": "a-tx", "side": "local", "gate": "send"}
+{"id": "a2", "at": 0, "association": "a-tx", "side": "remote", "gate": "receive"}
+{"id": "a3", "at": 0, "association": "a-rx", "side": "local", "gate": "receive"}
+{"id": "a4", "at": 0, "association": "a-rx", "side": "remote", "gate": "send"}
+{"id": "a5", "at": 0, "association": "c-tx", "side": "local", "gate": "send"}
+{"id": "a6", "at": 0, "association": "c-rx", "side": "local", "gate": "receive"}

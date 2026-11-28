@@ -65,5 +65,21 @@
         false
       ]
     ]
+  },
+  "initialSides": {
+    "fields": [
+      "id",
+      "at",
+      "association",
+      "side",
+      "gate"
+    ],
+    "references": [
+      [
+        "association",
+        "associations",
+        false
+      ]
+    ]
   }
 }

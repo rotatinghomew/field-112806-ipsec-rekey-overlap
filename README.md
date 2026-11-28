@@ -13,5 +13,6 @@ IPsec 演练用协商摘要和安全关联序号模拟数据面，不进行外�
 - `data/associations.ndjson`。可用字段为 `id path direction epoch traffic until replayWidth`。direction 是从站点看 tx 或 rx。traffic 是关联准许的业务流，replayWidth 表示序号窗口宽度。
 - `data/peerViews.ndjson`。可用字段为 `id at association side gate`。side 为 local 或 remote，gate 为 receive、send、withdrawn 或 lost。回执说明单端。
 - `data/packets.ndjson`。可用字段为 `id at association flow seq auth message`。auth 是接收端导出的合成认证结论。message 使用业务侧消息号。
+- `data/initialSides.ndjson`。可用字段为 `id at association side gate`。每项是切换前已确认状态，side 和 gate 与 peerViews 同义。
 
 `src/data.mjs` 提供按来源读取原始对象的入口，`data/format.json` 保存导出字段和引用的对应关系。
