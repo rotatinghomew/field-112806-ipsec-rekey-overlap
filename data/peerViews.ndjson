@@ -1,0 +1,7 @@
+{"id":"p1","at":7,"association":"b-tx","side":"local","gate":"send"}
+{"id":"p2","at":10,"association":"b-rx","side":"local","gate":"receive"}
+{"id":"p3","at":11,"association":"c-tx","side":"remote","gate":"receive"}
+{"id":"p4","at":12,"association":"b-rx","side":"remote","gate":"send"}
+{"id":"p5","at":14,"association":"a-tx","side":"remote","gate":"withdrawn"}
+{"id":"p6","at":17,"association":"b-tx","side":"remote","gate":"receive"}
+{"id":"p7","at":19,"association":"c-rx","side":"remote","gate":"send"}

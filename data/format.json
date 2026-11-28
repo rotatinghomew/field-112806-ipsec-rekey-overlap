@@ -1,0 +1,69 @@
+{
+  "traffic": {
+    "fields": [
+      "id",
+      "kind",
+      "source",
+      "destination",
+      "peer"
+    ],
+    "references": []
+  },
+  "associations": {
+    "fields": [
+      "id",
+      "path",
+      "direction",
+      "epoch",
+      "traffic",
+      "until",
+      "replayWidth"
+    ],
+    "references": [
+      [
+        "traffic",
+        "traffic",
+        true
+      ]
+    ]
+  },
+  "peerViews": {
+    "fields": [
+      "id",
+      "at",
+      "association",
+      "side",
+      "gate"
+    ],
+    "references": [
+      [
+        "association",
+        "associations",
+        false
+      ]
+    ]
+  },
+  "packets": {
+    "fields": [
+      "id",
+      "at",
+      "association",
+      "flow",
+      "seq",
+      "auth",
+      "message"
+    ],
+    "references": [
+      [
+        "association",
+        "associations",
+        false
+      ],
+      [
+        "flow",
+        "traffic",
+        false
+      ]
+    ]
+  }
+}

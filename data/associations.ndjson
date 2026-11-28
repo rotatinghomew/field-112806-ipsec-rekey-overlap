@@ -1,0 +1,6 @@
+{"id":"a-tx","path":"primary","direction":"tx","epoch":4,"traffic":["alerts","archive"],"until":30,"replayWidth":4}
+{"id":"a-rx","path":"primary","direction":"rx","epoch":4,"traffic":["alerts","archive"],"until":32,"replayWidth":4}
+{"id":"b-tx","path":"primary","direction":"tx","epoch":5,"traffic":["alerts","archive"],"until":60,"replayWidth":4}
+{"id":"b-rx","path":"primary","direction":"rx","epoch":5,"traffic":["alerts","archive"],"until":60,"replayWidth":4}
+{"id":"c-tx","path":"fallback","direction":"tx","epoch":2,"traffic":["alerts"],"until":70,"replayWidth":4}
+{"id":"c-rx","path":"fallback","direction":"rx","epoch":2,"traffic":["alerts"],"until":70,"replayWidth":4}
